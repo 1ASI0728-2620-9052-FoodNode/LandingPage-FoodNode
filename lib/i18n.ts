@@ -10,7 +10,7 @@ const es = {
       { id: "nosotros", label: "Quiénes Somos" }
     ],
     login: "Iniciar sesión",
-    signup: "Crear cuenta",
+    signup: "Explorar Foodly",
     openMenu: "Abrir menú",
     closeMenu: "Cerrar menú",
     langGroup: "Idioma",
@@ -225,7 +225,7 @@ const en: Dict = {
       { id: "nosotros", label: "About Us" }
     ],
     login: "Log in",
-    signup: "Sign up",
+    signup: "Explore Foodly",
     openMenu: "Open menu",
     closeMenu: "Close menu",
     langGroup: "Language",
